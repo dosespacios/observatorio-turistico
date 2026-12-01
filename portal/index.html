@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Observatorio Turístico Internacional</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Observatorio Turístico Internacional: inicio">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40" fill="none">
+          <circle cx="18" cy="21" r="13" stroke="currentColor" stroke-width="2.2"/>
+          <ellipse cx="18" cy="21" rx="5.5" ry="13" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M5.5 17h25M5.5 25h25" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M31 3.5c-3.3 0-6 2.6-6 5.9 0 4.3 6 10.1 6 10.1s6-5.8 6-10.1c0-3.3-2.7-5.9-6-5.9z" fill="var(--accent)"/>
+          <circle cx="31" cy="9.4" r="2.2" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-title">Observatorio Turístico Internacional</span>
+        <span class="brand-sub" id="brand-sub">Inteligencia turística de España, México y República Dominicana</span>
+      </span>
+    </a>
+    <div class="topbar-meta">
+      <span class="updated" id="updated"></span>
+      <span class="fuente-badge">Datos oficiales · INE · AENA · DataTur · Banco Central RD</span>
+    </div>
+  </header>
+
+  <nav class="filters" aria-label="Filtros">
+    <label class="filter">
+      <span>País</span>
+      <select id="f-pais"></select>
+    </label>
+    <label class="filter">
+      <span id="lbl-region">Comunidad</span>
+      <select id="f-region"></select>
+    </label>
+    <label class="filter" id="filtro-prov">
+      <span id="lbl-prov">Provincia</span>
+      <select id="f-prov"></select>
+    </label>
+    <label class="filter filter-wide">
+      <span>Destino</span>
+      <select id="f-dest"></select>
+    </label>
+    <label class="filter">
+      <span>Año</span>
+      <select id="f-anio"></select>
+    </label>
+    <label class="filter">
+      <span>Alojamiento</span>
+      <select id="f-tipo"></select>
+    </label>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1 id="titulo"></h1>
+      <p id="subtitulo" class="muted"></p>
+    </section>
+
+    <!-- Alojamiento -->
+    <section class="block" id="sec-aloj">
+      <div class="block-head">
+        <h2>Alojamiento turístico: demanda y ocupación</h2>
+        <span class="tag" id="tag-aloj">INE · Encuestas de ocupación</span>
+      </div>
+      <div class="kpis" id="kpis-aloj"></div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-head">
+            <h3>Evolución mensual</h3>
+            <div class="tabs" id="tabs-evol" role="tablist"></div>
+          </div>
+          <div class="chart-box"><canvas id="ch-evol"></canvas></div>
+          <p class="legend-note"><span class="dot dot-a"></span><span id="lg-actual"></span><span class="dot dot-b"></span><span id="lg-anterior"></span></p>
+        </article>
+        <article class="card">
+          <div class="card-head"><h3>Origen de los viajeros</h3></div>
+          <div class="chart-box"><canvas id="ch-origen"></canvas></div>
+          <p class="legend-note"><span class="dot dot-a"></span><span id="lg-residentes">Residentes</span><span class="dot dot-c"></span>No residentes</p>
+        </article>
+      </div>
+
+      <article class="card">
+        <div class="card-head">
+          <h3 id="tabla-titulo">Comparativa por territorio</h3>
+        </div>
+        <div class="table-wrap"><table class="data" id="tabla-terr"></table></div>
+      </article>
+    </section>
+
+    <!-- Conectividad aérea -->
+    <section class="block" id="sec-aereo">
+      <div class="block-head">
+        <h2>Conectividad aérea</h2>
+        <span class="tag" id="tag-aereo">AENA · Dataestur</span>
+      </div>
+      <p class="muted" id="aereo-nota"></p>
+      <div class="kpis" id="kpis-aereo"></div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-head"><h3 id="tit-pasajeros">Pasajeros por aeropuerto</h3></div>
+          <div class="chart-box"><canvas id="ch-pasajeros"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-head"><h3>Asientos programados por mercado internacional</h3></div>
+          <div class="chart-box chart-tall"><canvas id="ch-asientos"></canvas></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cruceros -->
+    <section class="block" id="sec-cruceros">
+      <div class="block-head">
+        <h2>Cruceros</h2>
+        <span class="tag" id="tag-cruceros">Puertos del Estado · Dataestur</span>
+      </div>
+      <p class="muted" id="cruceros-nota"></p>
+      <div class="kpis" id="kpis-cruceros"></div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-head"><h3>Pasajeros de crucero por puerto</h3></div>
+          <div class="chart-box"><canvas id="ch-cruceros"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <h3>Evolución mensual</h3>
+          </div>
+          <div class="chart-box"><canvas id="ch-cruceros-evol"></canvas></div>
+          <p class="legend-note"><span class="dot dot-a"></span><span id="lg-cru-actual"></span><span class="dot dot-b"></span><span id="lg-cru-anterior"></span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Frontur -->
+    <section class="block" id="sec-frontur">
+      <div class="block-head">
+        <h2>Mercados internacionales</h2>
+        <span class="tag">INE · Frontur (dato autonómico)</span>
+      </div>
+      <div class="kpis" id="kpis-frontur"></div>
+      <article class="card">
+        <div class="card-head"><h3>Turistas internacionales por país de residencia</h3></div>
+        <div class="chart-box chart-tall"><canvas id="ch-frontur"></canvas></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Fuentes:</strong> España: INE (Encuestas de ocupación hotelera, apartamentos, campings, turismo rural y albergues; Frontur),
+      AENA, conectividad aérea y tráfico de cruceros de Puertos del Estado, obtenidos mediante la API abierta de
+      <a href="https://www.dataestur.es/" target="_blank" rel="noopener">Dataestur (SEGITTUR)</a>.
+      México: ocupación hotelera de <a href="https://www.datatur.sectur.gob.mx/" target="_blank" rel="noopener">DataTur (SECTUR)</a>,
+      publicada en datos.gob.mx.
+      República Dominicana: tasa de ocupación por zona (ASONAHORES), llegada de pasajeros por aeropuerto y llegadas de
+      cruceros por puerto (Autoridad Portuaria Dominicana) del
+      <a href="https://www.bancentral.gov.do/a/d/2537-sector-turismo" target="_blank" rel="noopener">Banco Central</a>.</p>
+    <p>Las variaciones interanuales comparan los mismos meses del año anterior. Un guion (—) indica que el dato no se publica,
+      bien por secreto estadístico o porque esa encuesta no cubre ese territorio.</p>
+    <p id="disponibilidad" class="muted"></p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="data/observatorio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

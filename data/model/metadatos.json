@@ -1,0 +1,114 @@
+{
+    "actualizado":  "2026-11-26T22:54:12",
+    "periodo":  "2024-01 a 2026-12",
+    "ambito":  "España",
+    "fuentes":  {
+                    "EOH_CCAA_DL":  {
+                                        "filas":  2040,
+                                        "ultimo_mes":  "2026-10"
+                                    },
+                    "EOH_PROV_DL":  {
+                                        "filas":  5304,
+                                        "ultimo_mes":  "2026-10"
+                                    },
+                    "EOH_ZONA_TUR_DL":  {
+                                            "filas":  4896,
+                                            "ultimo_mes":  "2026-10"
+                                        },
+                    "EOH_PUNT_TUR_DL":  {
+                                            "filas":  10914,
+                                            "ultimo_mes":  "2026-10"
+                                        },
+                    "EOAP_CCAA_DL":  {
+                                         "filas":  1980,
+                                         "ultimo_mes":  "2026-09"
+                                     },
+                    "EOAP_PROVINCIA_DL":  {
+                                              "filas":  4950,
+                                              "ultimo_mes":  "2026-09"
+                                          },
+                    "EOAP_ZONA_TUR_DL":  {
+                                             "filas":  3663,
+                                             "ultimo_mes":  "2026-09"
+                                         },
+                    "EOAP_PUNT_TUR_DL":  {
+                                             "filas":  6435,
+                                             "ultimo_mes":  "2026-09"
+                                         },
+                    "EOAC_CCAA_DL":  {
+                                         "filas":  1980,
+                                         "ultimo_mes":  "2026-09"
+                                     },
+                    "EOAC_PROVINCIA_DL":  {
+                                              "filas":  4950,
+                                              "ultimo_mes":  "2026-09"
+                                          },
+                    "EOAC_ZONA_TUR_DL":  {
+                                             "filas":  4554,
+                                             "ultimo_mes":  "2026-09"
+                                         },
+                    "EOAC_PUNT_TUR_DL":  {
+                                             "filas":  2772,
+                                             "ultimo_mes":  "2026-09"
+                                         },
+                    "EOTR_CCAA_DL":  {
+                                         "filas":  1980,
+                                         "ultimo_mes":  "2026-09"
+                                     },
+                    "EOTR_PROVINCIA_DL":  {
+                                              "filas":  4950,
+                                              "ultimo_mes":  "2026-09"
+                                          },
+                    "EOTR_ZONA_TUR_DL":  {
+                                             "filas":  495,
+                                             "ultimo_mes":  "2026-09"
+                                         },
+                    "EOAL_CCAA_DL":  {
+                                         "filas":  1980,
+                                         "ultimo_mes":  "2026-09"
+                                     },
+                    "AENA_DESTINOS_DL":  {
+                                             "filas":  1624,
+                                             "ultimo_mes":  "2026-10"
+                                         },
+                    "CONECTIVIDAD_AEREA_CAPACIDAD_DL":  {
+                                                            "filas":  20489,
+                                                            "ultimo_mes":  "2026-12"
+                                                        },
+                    "FRONTUR_DL":  {
+                                       "filas":  11293,
+                                       "ultimo_mes":  "2026-09"
+                                   },
+                    "PUERTOS_DL":  {
+                                       "filas":  924,
+                                       "ultimo_mes":  "2026-09"
+                                   },
+                    "DATATUR_70_CENTROS":  {
+                                               "filas":  216,
+                                               "ultimo_mes":  "2024-12"
+                                           },
+                    "BCRD_LLEGADAS_MARITIMAS":  {
+                                                    "filas":  792,
+                                                    "ultimo_mes":  "2026-10"
+                                                },
+                    "BCRD_OCUPACION_ZONAS":  {
+                                                 "filas":  420,
+                                                 "ultimo_mes":  "2026-10"
+                                             },
+                    "BCRD_LLEGADAS_AEROPUERTO":  {
+                                                     "filas":  340,
+                                                     "ultimo_mes":  null
+                                                 }
+                },
+    "filas_modelo":  {
+                         "fact_alojamiento":  254755,
+                         "fact_aereo":  1964,
+                         "fact_conectividad":  20489,
+                         "fact_frontur":  11293,
+                         "fact_cruceros":  2640,
+                         "dim_territorio":  403
+                     },
+    "avisos":  [
+
+               ]
+}

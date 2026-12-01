@@ -1,0 +1,18 @@
+Datos de México (DataTur, Secretaría de Turismo)
+================================================
+
+El servidor de datos abiertos de México bloquea las descargas automáticas desde fuera,
+así que este fichero se descarga a mano y se deja en esta carpeta.
+
+1. Abre en tu navegador:
+   https://repodatos.atdt.gob.mx/s_turismo/ocupacion_hotelera/Base70centros.csv
+   (Ficha del conjunto de datos: "Ocupación hotelera en los 70 destinos principales
+   monitoreados en DataTur", en datos.gob.mx).
+
+2. Guarda el fichero aquí, con su nombre original:
+   observatorio-turistico\data\manual\mexico\Base70centros.csv
+
+3. Ejecuta Update-Observatorio.ps1. El script lo lee y carga los destinos configurados
+   en config\fuentes.psd1 (de momento Cozumel y Querétaro).
+
+Para actualizar los datos, vuelve a descargar el fichero y sustituye el anterior.
